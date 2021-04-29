@@ -2,8 +2,10 @@ For more info (https://sonarcloud.io/documentation/getting-started/github/)( sou
 # Getting started with GitHub
       1) Signing in to SonarCloud - There is no such thing as a "SonarCloud-only" account. Your SonarCloud account is always tied to a repository service 
          account.
+
       2) Once you have successfully logged in you will see the SonarCloud welcome screen. Click on Import projects from GitHub.
                 ![](https://sonarcloud.io/images/embed-doc/images/getting-started-github-welcome.png)
+
       3) Set up your organization
           a) Connect your GitHub organization with SonarCloud - When prompted, install the SonarCloud application on GitHub. 
               # This step allows SonarCloud to access your GitHub organization or personal account. 
@@ -33,6 +35,7 @@ For more info (https://sonarcloud.io/documentation/getting-started/github/)( sou
               # SonarCloud will first check your imported repository to see if it qualifies for automatic analysis. 
                If it does, then the analysis will start automatically and the results will appear shortly. 
                Otherwise, proceed with CI-based analysis.
+
      5) See your analysis results 
               # Once your analysis is complete, SonarCloud will display your analysis results.
 ![](https://sonarcloud.io/images/embed-doc/images/getting-started-results.png)
